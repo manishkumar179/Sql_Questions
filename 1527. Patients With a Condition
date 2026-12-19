@@ -3,3 +3,5 @@
 select patient_id, patient_name, conditions
 from Patients
 where conditions like 'DIAB1%' or conditions like '% DIAB1%';
+
+# This code is written in my sql to find patient with condition
